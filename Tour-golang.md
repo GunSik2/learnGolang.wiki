@@ -10,3 +10,5 @@ t := new(T)
 a := []int{1, 2}
 a := make([]int, 2)
 '''
+- map type created using make
+m := make(map(string)Vertex)
